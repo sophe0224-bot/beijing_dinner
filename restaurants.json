@@ -1,0 +1,516 @@
+[
+  {
+    "id": "lamdre",
+    "number": "01",
+    "name": "兰斋",
+    "englishName": "LAMDRE",
+    "fullName": "兰斋LAMDRE",
+    "price": 1262,
+    "area": "三里屯/工体",
+    "cuisine": "素食",
+    "address": "工体北路四号院(机电院内)14幢1—04",
+    "dianping": "https://m.dianping.com/shopinfo/G6RdvezTJMB35es1?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=109&cityid=2&isoversea=0",
+    "summary": "素食的细腻，藏在一席之间。",
+    "atmosphere": "深色调与克制的灯光，氛围描述依据所附环境照片。",
+    "pros": "好吃、拍照好看、会送小蛋糕",
+    "cons": "包间丑陋",
+    "photoExperience": "拍照好看；包间不合心意",
+    "transport": "待补充",
+    "hours": "待补充",
+    "menu": "待补充",
+    "recommendedDishes": "待补充",
+    "personalReview": "好吃、拍照好看、会送小蛋糕。需要留意：包间丑陋。",
+    "cover": {
+      "src": "assets/lamdre-2.webp",
+      "thumb": "assets/lamdre-2-small.webp",
+      "caption": "店内环境1",
+      "category": "环境",
+      "width": 924,
+      "height": 1236
+    },
+    "images": [
+      {
+        "src": "assets/lamdre-2.webp",
+        "thumb": "assets/lamdre-2-small.webp",
+        "caption": "店内环境1",
+        "category": "环境",
+        "width": 924,
+        "height": 1236
+      },
+      {
+        "src": "assets/lamdre-3.webp",
+        "thumb": "assets/lamdre-3-small.webp",
+        "caption": "店内环境2",
+        "category": "环境",
+        "width": 836,
+        "height": 1254
+      },
+      {
+        "src": "assets/lamdre-4.webp",
+        "thumb": "assets/lamdre-4-small.webp",
+        "caption": "店内环境3",
+        "category": "环境",
+        "width": 934,
+        "height": 1248
+      },
+      {
+        "src": "assets/lamdre-5.webp",
+        "thumb": "assets/lamdre-5-small.webp",
+        "caption": "生日蛋糕1",
+        "category": "生日礼遇",
+        "width": 930,
+        "height": 1250
+      },
+      {
+        "src": "assets/lamdre-6.webp",
+        "thumb": "assets/lamdre-6-small.webp",
+        "caption": "生日蛋糕2",
+        "category": "生日礼遇",
+        "width": 930,
+        "height": 1244
+      },
+      {
+        "src": "assets/lamdre-7.webp",
+        "thumb": "assets/lamdre-7-small.webp",
+        "caption": "生日长寿面",
+        "category": "生日礼遇",
+        "width": 930,
+        "height": 1246
+      },
+      {
+        "src": "assets/lamdre-8.webp",
+        "thumb": "assets/lamdre-8-small.webp",
+        "caption": "菜品",
+        "category": "菜品",
+        "width": 938,
+        "height": 1244
+      }
+    ],
+    "coordinates": null,
+    "coordinateSource": null
+  },
+  {
+    "id": "lingyun",
+    "number": "02",
+    "name": "崚云",
+    "englishName": "LINGYUN",
+    "fullName": "崚云LINGYUN",
+    "price": 1778,
+    "area": "沙滩/美术馆",
+    "cuisine": "特色菜",
+    "address": "沙滩后街22号7号楼",
+    "dianping": "https://m.dianping.com/shopinfo/k5MgScFa0i5MF1Zu?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=34284&cityid=2&isoversea=0",
+    "summary": "在高挑屋檐下，为生日留一席。",
+    "atmosphere": "高挑的斜顶与深色空间，氛围描述依据所附环境照片。",
+    "pros": "菜很好吃、环境高级、会送一个福字小蛋糕",
+    "cons": "没有包间",
+    "photoExperience": "环境高级，具体拍照评价待补充",
+    "transport": "待补充",
+    "hours": "待补充",
+    "menu": "待补充",
+    "recommendedDishes": "待补充",
+    "personalReview": "菜很好吃、环境高级、会送一个福字小蛋糕。需要留意：没有包间。",
+    "cover": {
+      "src": "assets/lingyun-7.webp",
+      "thumb": "assets/lingyun-7-small.webp",
+      "caption": "餐厅环境3",
+      "category": "环境",
+      "width": 1218,
+      "height": 1600
+    },
+    "images": [
+      {
+        "src": "assets/lingyun-2.webp",
+        "thumb": "assets/lingyun-2-small.webp",
+        "caption": "生日蛋糕",
+        "category": "生日礼遇",
+        "width": 1221,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-3.webp",
+        "thumb": "assets/lingyun-3-small.webp",
+        "caption": "菜品1",
+        "category": "菜品",
+        "width": 1078,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-4.webp",
+        "thumb": "assets/lingyun-4-small.webp",
+        "caption": "菜品2",
+        "category": "菜品",
+        "width": 1211,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-5.webp",
+        "thumb": "assets/lingyun-5-small.webp",
+        "caption": "餐厅环境1",
+        "category": "环境",
+        "width": 1214,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-6.webp",
+        "thumb": "assets/lingyun-6-small.webp",
+        "caption": "餐厅环境2",
+        "category": "环境",
+        "width": 1208,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-7.webp",
+        "thumb": "assets/lingyun-7-small.webp",
+        "caption": "餐厅环境3",
+        "category": "环境",
+        "width": 1218,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-8.webp",
+        "thumb": "assets/lingyun-8-small.webp",
+        "caption": "餐厅环境4",
+        "category": "环境",
+        "width": 1221,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-9.webp",
+        "thumb": "assets/lingyun-9-small.webp",
+        "caption": "餐厅环境5",
+        "category": "环境",
+        "width": 1205,
+        "height": 1600
+      },
+      {
+        "src": "assets/lingyun-10.webp",
+        "thumb": "assets/lingyun-10-small.webp",
+        "caption": "餐厅环境6",
+        "category": "环境",
+        "width": 1214,
+        "height": 1600
+      }
+    ],
+    "coordinates": null,
+    "coordinateSource": null
+  },
+  {
+    "id": "yan-garden",
+    "number": "03",
+    "name": "檐庭",
+    "englishName": "Yan Garden by Chef Fei",
+    "fullName": "檐庭 Yan Garden by Chef Fei 北京前门文华东方酒店",
+    "price": 1236,
+    "area": "前门商圈",
+    "cuisine": "粤菜馆",
+    "address": "草厂九条12号",
+    "dianping": "https://m.dianping.com/shopinfo/k3WVbJsQ3KCOMIDO?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=205&cityid=2&isoversea=0",
+    "summary": "四合院里的粤味与温柔礼遇。",
+    "atmosphere": "四合院庭景与暖色室内，午餐、晚餐及包间照片可分别查看。",
+    "pros": "生日会送长寿面、服务好、在四合院环境很好、菜很好吃",
+    "cons": "包间其实没有大厅好看",
+    "photoExperience": "四合院环境好；大厅更好看",
+    "transport": "待补充",
+    "hours": "待补充",
+    "menu": "待补充",
+    "recommendedDishes": "待补充",
+    "personalReview": "生日会送长寿面、服务好、在四合院环境很好、菜很好吃。需要留意：包间其实没有大厅好看。",
+    "cover": {
+      "src": "assets/yan-garden-2.webp",
+      "thumb": "assets/yan-garden-2-small.webp",
+      "caption": "四合院环境",
+      "category": "环境",
+      "width": 928,
+      "height": 1240
+    },
+    "images": [
+      {
+        "src": "assets/yan-garden-0.webp",
+        "thumb": "assets/yan-garden-0-small.webp",
+        "caption": "包间午餐环境",
+        "category": "环境",
+        "width": 1050,
+        "height": 1388
+      },
+      {
+        "src": "assets/yan-garden-1.webp",
+        "thumb": "assets/yan-garden-1-small.webp",
+        "caption": "包间晚餐环境",
+        "category": "环境",
+        "width": 944,
+        "height": 1254
+      },
+      {
+        "src": "assets/yan-garden-2.webp",
+        "thumb": "assets/yan-garden-2-small.webp",
+        "caption": "四合院环境",
+        "category": "环境",
+        "width": 928,
+        "height": 1240
+      },
+      {
+        "src": "assets/yan-garden-3.webp",
+        "thumb": "assets/yan-garden-3-small.webp",
+        "caption": "大厅环境",
+        "category": "环境",
+        "width": 820,
+        "height": 1250
+      },
+      {
+        "src": "assets/yan-garden-5.webp",
+        "thumb": "assets/yan-garden-5-small.webp",
+        "caption": "生日长寿面",
+        "category": "生日礼遇",
+        "width": 1211,
+        "height": 1600
+      }
+    ],
+    "coordinates": null,
+    "coordinateSource": null
+  },
+  {
+    "id": "hanlin",
+    "number": "04",
+    "name": "京艷·翰林书院",
+    "englishName": null,
+    "fullName": "京艷·翰林书院",
+    "price": 880,
+    "area": "雍和宫/地坛",
+    "cuisine": "官府菜",
+    "address": "箭厂胡同22号（近五道营胡同口）",
+    "dianping": "https://m.dianping.com/shopinfo/k1pdH7Z1dL4X5HLJ?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=1787&cityid=2&isoversea=0",
+    "summary": "胡同深处，一场有仪式感的相聚。",
+    "atmosphere": "胡同院落与庄重室内，包间偏商务。",
+    "pros": "环境高端大气，烤鸭好吃，生日礼遇多，会送花和布置",
+    "cons": "包间较商务，不好出片",
+    "photoExperience": "包间不好出片",
+    "transport": "待补充",
+    "hours": "待补充",
+    "menu": "待补充",
+    "recommendedDishes": "烤鸭（原文提及）",
+    "personalReview": "环境高端大气，烤鸭好吃，生日礼遇多，会送花和布置。需要留意：包间较商务，不好出片。",
+    "cover": {
+      "src": "assets/hanlin-7.webp",
+      "thumb": "assets/hanlin-7-small.webp",
+      "caption": "环境1",
+      "category": "环境",
+      "width": 1196,
+      "height": 1600
+    },
+    "images": [
+      {
+        "src": "assets/hanlin-1.webp",
+        "thumb": "assets/hanlin-1-small.webp",
+        "caption": "包间1",
+        "category": "环境",
+        "width": 920,
+        "height": 1192
+      },
+      {
+        "src": "assets/hanlin-2.webp",
+        "thumb": "assets/hanlin-2-small.webp",
+        "caption": "包间2",
+        "category": "环境",
+        "width": 1203,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-3.webp",
+        "thumb": "assets/hanlin-3-small.webp",
+        "caption": "大厅1",
+        "category": "环境",
+        "width": 1080,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-4.webp",
+        "thumb": "assets/hanlin-4-small.webp",
+        "caption": "大厅2",
+        "category": "环境",
+        "width": 1205,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-5.webp",
+        "thumb": "assets/hanlin-5-small.webp",
+        "caption": "大厅3",
+        "category": "环境",
+        "width": 1194,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-6.webp",
+        "thumb": "assets/hanlin-6-small.webp",
+        "caption": "大厅4",
+        "category": "环境",
+        "width": 1320,
+        "height": 981
+      },
+      {
+        "src": "assets/hanlin-7.webp",
+        "thumb": "assets/hanlin-7-small.webp",
+        "caption": "环境1",
+        "category": "环境",
+        "width": 1196,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-8.webp",
+        "thumb": "assets/hanlin-8-small.webp",
+        "caption": "环境2",
+        "category": "环境",
+        "width": 1205,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-9.webp",
+        "thumb": "assets/hanlin-9-small.webp",
+        "caption": "环境3",
+        "category": "环境",
+        "width": 1072,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-10.webp",
+        "thumb": "assets/hanlin-10-small.webp",
+        "caption": "环境4",
+        "category": "环境",
+        "width": 1067,
+        "height": 1600
+      },
+      {
+        "src": "assets/hanlin-11.webp",
+        "thumb": "assets/hanlin-11-small.webp",
+        "caption": "生日礼遇1",
+        "category": "生日礼遇",
+        "width": 926,
+        "height": 1230
+      },
+      {
+        "src": "assets/hanlin-12.webp",
+        "thumb": "assets/hanlin-12-small.webp",
+        "caption": "生日礼遇2",
+        "category": "生日礼遇",
+        "width": 926,
+        "height": 1240
+      },
+      {
+        "src": "assets/hanlin-13.webp",
+        "thumb": "assets/hanlin-13-small.webp",
+        "caption": "生日礼遇3",
+        "category": "生日礼遇",
+        "width": 920,
+        "height": 1240
+      },
+      {
+        "src": "assets/hanlin-14.webp",
+        "thumb": "assets/hanlin-14-small.webp",
+        "caption": "生日礼遇4",
+        "category": "生日礼遇",
+        "width": 922,
+        "height": 1600
+      }
+    ],
+    "coordinates": null,
+    "coordinateSource": null
+  },
+  {
+    "id": "nishiki",
+    "number": "05",
+    "name": "锦 NISHIKI",
+    "englishName": "NISHIKI",
+    "fullName": "锦NISHIKI(CBD国贸店)",
+    "price": 2380,
+    "area": "国贸/建外",
+    "cuisine": "日本料理",
+    "address": "金和东路20号正大中心北塔商业3层L303",
+    "dianping": "https://m.dianping.com/shopinfo/G3M5R5qX9PrK8Ikx?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=224&cityid=2&isoversea=0",
+    "summary": "在国贸，把庆祝交给一席日料。",
+    "atmosphere": "木色包间与板前空间，氛围描述依据所附环境照片。",
+    "pros": "好吃，创新融合菜，包间好看；原文提及一个1000元套餐，内容与现价待确认",
+    "cons": "有海鲜，同行长辈可能不爱吃",
+    "photoExperience": "包间好看",
+    "transport": "待补充",
+    "hours": "待补充",
+    "menu": "待补充",
+    "recommendedDishes": "待补充",
+    "personalReview": "好吃，创新融合菜，包间好看；原文提及一个1000元套餐，内容与现价待确认。需要留意：有海鲜，同行长辈可能不爱吃。",
+    "cover": {
+      "src": "assets/nishiki-1.webp",
+      "thumb": "assets/nishiki-1-small.webp",
+      "caption": "包间环境2",
+      "category": "环境",
+      "width": 1214,
+      "height": 1600
+    },
+    "images": [
+      {
+        "src": "assets/nishiki-0.webp",
+        "thumb": "assets/nishiki-0-small.webp",
+        "caption": "包间环境",
+        "category": "环境",
+        "width": 736,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-1.webp",
+        "thumb": "assets/nishiki-1-small.webp",
+        "caption": "包间环境2",
+        "category": "环境",
+        "width": 1214,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-2.webp",
+        "thumb": "assets/nishiki-2-small.webp",
+        "caption": "包间环境3",
+        "category": "环境",
+        "width": 1199,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-3.webp",
+        "thumb": "assets/nishiki-3-small.webp",
+        "caption": "包间环境4",
+        "category": "环境",
+        "width": 1212,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-4.webp",
+        "thumb": "assets/nishiki-4-small.webp",
+        "caption": "板前环境",
+        "category": "环境",
+        "width": 1216,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-5.webp",
+        "thumb": "assets/nishiki-5-small.webp",
+        "caption": "生日蛋糕",
+        "category": "生日礼遇",
+        "width": 1080,
+        "height": 1440
+      },
+      {
+        "src": "assets/nishiki-6.webp",
+        "thumb": "assets/nishiki-6-small.webp",
+        "caption": "生日蛋糕2",
+        "category": "生日礼遇",
+        "width": 1205,
+        "height": 1600
+      },
+      {
+        "src": "assets/nishiki-7.webp",
+        "thumb": "assets/nishiki-7-small.webp",
+        "caption": "菜品",
+        "category": "菜品",
+        "width": 1213,
+        "height": 1600
+      }
+    ],
+    "coordinates": null,
+    "coordinateSource": null
+  }
+]
